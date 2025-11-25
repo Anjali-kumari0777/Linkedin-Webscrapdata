@@ -1,0 +1,7 @@
+
+output Like
+=== EXPERIENCE JSON ===
+{'title': 'Programmer Analyst', 'company': 'Zindagi Technologies · Full-time', 'duration': 'Zindagi Technologies · Full-time', 'location': 'Delhi, India · On-site'}
+{'title': 'Python Developer', 'company': 'Velocis Systems Private Limited · Full-time', 'duration': 'Velocis Systems Private Limited · Full-time', 'location': 'Noida, Uttar Pradesh, India · On-site'}
+{'title': 'Web Application Developer', 'company': 'ForeanTech · Full-time', 'duration': 'ForeanTech · Full-time', 'location': 'Gurugram, Haryana, India · On-site'}
+{'title': 'Web developer in zekardo atomotive solution ', 'company': 'Zekardo Automotive Solutions · Full-time', 'duration': 'Zekardo Automotive Solutions · Full-time', 'location': 'Gurugram, Haryana, India'}
